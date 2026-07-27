@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "phishing-email-analyzer"
+version = "0.1.0"
+description = "Initial scaffold for Phishing Email Analyzer"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Santiago Patiño Guerrero" }]
+dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/phishing_email_analyzer"]
